@@ -1,1 +1,2 @@
-Shalini will add here the test strategy and documentation!!
+
+## Find Information about Products and Services project Test Strategy document
